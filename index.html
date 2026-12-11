@@ -1,298 +1,181 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IE">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="iTelematik – Ireland's leading AI platform for school management, built by and for Irish educators." />
-  <title>iTelematik – AI Solutions for Irish Education</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Asset OS — Your AI-powered asset and operations platform | ITELEMATIK LIMITED</title>
+  <meta name="description" content="Asset OS, developed by ITELEMATIK LIMITED in Ireland, brings asset records, documents, maintenance, compliance and AI-powered assistance together for homes and businesses.">
+  <meta name="author" content="ITELEMATIK LIMITED">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ITELEMATIK LIMITED">
+  <meta property="og:title" content="Asset OS — Everything you manage, in one place">
+  <meta property="og:description" content="An AI-first asset and operations platform for households and businesses, developed in Ireland by ITELEMATIK LIMITED.">
+  <meta property="og:url" content="https://itelematik.com/">
+  <link rel="canonical" href="https://itelematik.com/">
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@graph":[
+      {
+        "@type":"Organization",
+        "@id":"https://itelematik.com/#organization",
+        "name":"ITELEMATIK LIMITED",
+        "alternateName":"iTelematik",
+        "legalName":"ITELEMATIK LIMITED",
+        "url":"https://itelematik.com/",
+        "logo":"https://itelematik.com/itelematik-logo.png",
+        "description":"Irish software company developing Asset OS, an AI-powered asset and operations platform for homes and businesses.",
+        "foundingDate":"2021-04-26",
+        "identifier":{"@type":"PropertyValue","propertyID":"Irish Companies Registration Office (CRO)","value":"693710"},
+        "leiCode":"984500E9VEAC66475585",
+        "address":{"@type":"PostalAddress","streetAddress":"2 Shackleton Manor","addressLocality":"Lucan","addressRegion":"Dublin","postalCode":"K78 K4A7","addressCountry":"IE"},
+        "sameAs":["https://lei.bloomberg.com/leis/view/984500E9VEAC66475585"],
+        "contactPoint":{"@type":"ContactPoint","contactType":"business enquiries","url":"https://itelematik.com/#contact"}
+      },
+      {
+        "@type":"WebSite",
+        "@id":"https://itelematik.com/#website",
+        "name":"ITELEMATIK LIMITED — Asset OS",
+        "url":"https://itelematik.com/",
+        "publisher":{"@id":"https://itelematik.com/#organization"}
+      },
+      {
+        "@type":"SoftwareApplication",
+        "@id":"https://itelematik.com/#asset-os",
+        "name":"Asset OS",
+        "url":"https://itelematik.com/",
+        "applicationCategory":"BusinessApplication",
+        "description":"An AI-first platform designed to organise physical assets, documents, maintenance, compliance records and everyday operations for homes and businesses.",
+        "publisher":{"@id":"https://itelematik.com/#organization"}
+      }
+    ]
+  }
+  </script>
   <style>
-    html {
-      scroll-behavior: smooth;
-    }
-    body {
-      margin: 0;
-      font-family: 'Inter', sans-serif;
-      color: #1a1a1a;
-      background-color: #ffffff;
-      scroll-behavior: smooth;
-    }
-    header {
-      padding: 2rem 4rem;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      background-color: #f2f9ff;
-    }
-    nav a {
-      margin-left: 2rem;
-      text-decoration: none;
-      color: #1a1a1a;
-      font-weight: 600;
-    }
-    .hero {
-      background: linear-gradient(135deg, #0077ff, #ff6f61);
-      padding: 8rem 2rem;
-      text-align: center;
-      color: white;
-    }
-    .hero h1 {
-      font-size: 3rem;
-      margin-bottom: 1rem;
-    }
-    .hero p {
-      font-size: 1.25rem;
-      margin-bottom: 2rem;
-    }
-    .cta-button {
-      background-color: #ff6f61;
-      color: white;
-      padding: 1rem 2rem;
-      border: none;
-      border-radius: 8px;
-      font-size: 1rem;
-      cursor: pointer;
-      text-decoration: none;
-    }
-    .section {
-      padding: 8rem 2rem;
-      text-align: center;
-    }
-    .section:nth-of-type(even) {
-      background-color: #f2f9ff;
-    }
-    .feature-icons {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 2rem;
-      margin-top: 3rem;
-    }
-    .feature-icons .icon-card {
-      width: 240px;
-      padding: 2rem;
-      border-radius: 12px;
-      background: white;
-      box-shadow: 0 6px 18px rgba(0,0,0,0.05);
-      text-align: center;
-    }
-    .icon-card i {
-      font-size: 2rem;
-      color: #ff6f61;
-      margin-bottom: 1rem;
-    }
-    .icon-card h4 {
-      margin-bottom: 0.5rem;
-      font-size: 1.1rem;
-      color: #0077ff;
-    }
-    footer {
-      text-align: center;
-      padding: 2rem;
-      background-color: #ffeae6;
-      font-size: 0.9rem;
-      color: #555;
-    }
+    :root{--ink:#172a2c;--muted:#526563;--green:#176c56;--deep:#123a33;--paper:#f5f7f3;--line:#dce6df;--white:#fff;--lime:#d8f4b4;--radius:22px;--max:1180px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#fff}a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #5a9679;outline-offset:4px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.13;letter-spacing:-.035em}h1{font-size:clamp(2.9rem,6.1vw,5.4rem);font-weight:750}h2{font-size:clamp(2rem,4vw,3.35rem)}h3{font-size:1.25rem}p{color:var(--muted)}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}.eyebrow{font-size:.77rem;letter-spacing:.13em;font-weight:750;text-transform:uppercase;color:var(--green);margin-bottom:15px}.lead{font-size:1.12rem;max-width:680px;margin-top:18px}.section{padding:90px 0}.soft{background:var(--paper)}.skip{position:absolute;left:8px;top:-100px;background:white;padding:10px;z-index:20}.skip:focus{top:8px}
+    header{position:sticky;top:0;z-index:10;background:#fffffffa;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:84px}.brand{display:flex;flex-direction:column;text-decoration:none;line-height:1.18;flex-shrink:0}.brand strong{font-size:1.55rem;letter-spacing:-.065em}.brand small{font-size:.67rem;letter-spacing:.07em;color:var(--muted);margin-top:5px;font-weight:650}nav{display:flex;align-items:center;gap:25px}nav a{text-decoration:none;font-size:.88rem;font-weight:650;color:var(--muted)}nav a:hover{color:var(--green)}.button{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border:1px solid transparent;border-radius:10px;padding:13px 22px;font:inherit;font-weight:700;line-height:1.25;background:var(--green);color:white;cursor:pointer}.button:hover{background:#115443}.button.secondary{color:var(--green);border-color:#b9d1c5;background:transparent}.button.secondary:hover{background:#e8f1eb}nav .button{color:white;font-size:.86rem}
+    .hero{padding:94px 0 82px;background:linear-gradient(120deg,#f1f7ed 0%,#f9fbf7 65%,#e7f2eb 100%);overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:55px;align-items:center}.hero h1 span{color:var(--green)}.hero .lead{max-width:570px;font-size:1.19rem}.actions{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 18px}.hero-note{font-size:.88rem}.preview{border:1px solid #d5e0d8;border-radius:25px;background:white;padding:22px;box-shadow:0 24px 70px #214a3520;min-width:0}.preview-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;gap:12px}.preview-head strong{font-size:1.08rem}.preview-head small{color:var(--muted);font-size:.68rem;text-align:right}.preview h3{font-size:1.7rem;margin-bottom:6px}.preview .caption{font-size:.83rem;margin-bottom:20px}.preview-label{font-size:.72rem;font-weight:750;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:18px 0 8px}.task{display:flex;align-items:center;gap:11px;border:1px solid var(--line);padding:12px;border-radius:12px;margin-top:8px}.task-icon{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:#e8f2e9;color:var(--green);font-weight:800;flex-shrink:0;font-size:.85rem}.task-icon.amber{background:#fff1df;color:#945c1e}.task strong,.task small{display:block}.task strong{font-size:.87rem}.task small{color:var(--muted);font-size:.72rem}.task .due{margin-left:auto;color:var(--muted);font-size:.69rem;text-align:right;flex-shrink:0}.ask{margin-top:17px;border-radius:13px;background:var(--deep);color:white;padding:16px}.ask strong{font-size:.8rem;color:var(--lime)}.ask p{color:white;font-size:.88rem;margin-top:5px}.strip{border-bottom:1px solid var(--line)}.strip .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:15px;padding-block:22px;font-size:.87rem;font-weight:650;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:35px}.card{padding:27px;border:1px solid var(--line);border-radius:var(--radius);background:white;min-width:0}.card h3{margin:17px 0 10px}.card p{font-size:.95rem}.feature-icon{display:inline-grid;place-items:center;width:43px;height:43px;border-radius:12px;background:#e7f2e9;color:var(--green);font-weight:800;font-size:.9rem}.feature-icon svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.audiences{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:35px}.audience{border-radius:var(--radius);padding:35px;background:#e9f2e7;border:1px solid #d7e5d6}.audience.business{background:#eaf1f1;border-color:#d8e5e5}.audience h3{font-size:1.75rem;margin-bottom:12px}.audience ul,.privacy ul{padding-left:20px;margin:20px 0 0;color:var(--ink)}.audience li,.privacy li{margin:9px 0}.audience li::marker,.privacy li::marker{color:var(--green)}.tag{display:inline-block;font-size:.75rem;font-weight:700;color:var(--green);margin-bottom:16px}.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:25px;margin-top:35px}.step{border-top:2px solid #b8d2c2;padding-top:20px}.step b{font-size:.78rem;color:var(--green)}.step h3{margin:12px 0 10px}.step p{font-size:.94rem}.dark{background:var(--deep);color:white}.dark .eyebrow{color:var(--lime)}.dark p{color:#d8e7df}.dark .card{background:#214b43;border-color:#396259}.dark .card p{color:#d8e7df}.dark .card h3{color:white}.dark .tag{color:var(--lime)}.dark .feature-icon{background:#365e51;color:var(--lime)}.roadmap{margin-top:24px;font-size:.86rem}.split{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:start}.privacy{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:29px}.privacy h3{font-size:1.35rem}.company{border:1px solid var(--line);border-radius:var(--radius);padding:29px;background:white}.company dl{margin:0}.company dl div{display:grid;grid-template-columns:1fr 1.4fr;gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}.company dl div:last-child{border:0}.company dt{font-size:.82rem;color:var(--muted)}.company dd{margin:0;font-size:.9rem;font-weight:600;overflow-wrap:anywhere}.company a{color:var(--green)}address{font-style:normal}.contact-form{display:grid;gap:15px}.contact-form label{font-size:.85rem;font-weight:650}.contact-form input,.contact-form select,.contact-form textarea{display:block;width:100%;margin-top:6px;font:inherit;color:var(--ink);background:white;border:1px solid #bfcfc5;border-radius:9px;padding:12px}.contact-form textarea{resize:vertical;min-height:125px}.contact-form .button{justify-self:start}.form-note{font-size:.8rem}.footer{padding:45px 0 30px;background:#102e29;color:#e9f2ed}.footer p,.footer address{color:#c6d9ce;font-size:.86rem}.footer-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}.footer strong{display:block;margin-bottom:9px}.footer a{color:#dbeee2;overflow-wrap:anywhere}.footer-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-top:28px;padding-top:20px;border-top:1px solid #3b574e}.footer-bottom p{font-size:.76rem}
+    @media(max-width:900px){.hero-grid,.split{grid-template-columns:1fr;gap:32px}.hero{padding:65px 0}.preview{max-width:570px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.nav{flex-wrap:wrap;padding:16px 0;gap:12px}nav{gap:15px;flex-wrap:wrap}.section{padding:65px 0}}
+    @media(max-width:560px){.wrap{width:calc(100% - 32px)}header{position:static}html{scroll-padding-top:12px}.nav{align-items:flex-start;flex-direction:column}nav{width:100%;gap:12px}nav a{font-size:.8rem}nav .button{padding:9px 12px}.grid,.audiences,.steps,.footer-grid{grid-template-columns:1fr}.section{padding:52px 0}.hero{padding:48px 0}.hero-grid{gap:29px}.preview{padding:15px}.card,.audience,.privacy,.company{padding:22px}.company dl div{grid-template-columns:1fr;gap:2px}.task{padding:9px;gap:8px}.task .due{font-size:.63rem}.strip .wrap{justify-content:flex-start;gap:9px 20px}.lead{font-size:1rem}.footer-grid{gap:25px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   </style>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <header>
-    <div class="logo">
-      <img src="itelematik-logo.png" alt="iTelematik Logo" style="height: 160px; width: auto;">
-</div>
-    <nav>
-      <a href="#ai-engine">AI Engine</a>
-      <a href="#gdpr">Compliance</a>
-      <a href="#benefits">Benefits</a>
-      <a href="#comparison">Comparison</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
+    <div class="wrap nav">
+      <a class="brand" href="#main" aria-label="Asset OS by ITELEMATIK LIMITED, home"><strong>Asset OS<span style="color:var(--green)">.</span></strong><small>BY ITELEMATIK LIMITED</small></a>
+      <nav aria-label="Main navigation">
+        <a href="#platform">Platform</a><a href="#solutions">Solutions</a><a href="#ai">AI</a><a href="#about">Company</a><a class="button" href="#contact">Get in touch</a>
+      </nav>
+    </div>
   </header>
-
-  <section class="hero">
-  <h1 style="font-size: 2.75rem; max-width: 800px; margin: 0 auto 1rem; line-height: 1.3;">AI-Powered School Management<br>for Irish Education</h1>
-  <p style="max-width: 640px; margin: 0 auto 2rem; font-size: 1.15rem; line-height: 1.6; color: #fdfdfd;">Welcome to NeuroCampus — Ireland’s intelligent school platform that simplifies scheduling, boosts learning, and empowers every stakeholder through AI.</p>
-  <a href="#contact" class="cta-button">Request a Demo</a>
-</section>
-
-  <section class="section" id="ai-engine">
-    <h2 style="font-size: 2rem; margin-bottom: 1rem; color: #0077ff;"><i class="fas fa-brain"></i> NeuroCampus AI Engine</h2>
-    <p style="max-width: 700px; margin: 0 auto 2rem; font-size: 1.1rem; line-height: 1.7; color: #333;">NeuroCampus integrates cutting-edge AI to help schools predict, adapt, and act intelligently — tailored for the Irish education system.</p>
-    <div class="feature-icons">
-      <div class="icon-card">
-        <i class="fas fa-sync-alt"></i>
-        <h4>Adaptive Learning Models</h4>
-        <p style="max-width: 700px; margin: 0 auto 2rem; font-size: 1.1rem; line-height: 1.7; color: #333;">Continuously tuned AI models that evolve with your school’s data patterns and student needs.</p>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">AI-first asset &amp; operations management</p>
+          <h1>Everything you manage.<br><span>One intelligent place.</span></h1>
+          <p class="lead">Asset OS brings your physical assets, documents, maintenance, compliance records and everyday tasks together. Know what you own, what needs attention and what to do next.</p>
+          <div class="actions"><a class="button" href="#contact">Register your interest</a><a class="button secondary" href="#platform">Explore the platform</a></div>
+          <p class="hero-note">For homes and businesses · Developed in Ireland by ITELEMATIK LIMITED</p>
+        </div>
+        <div class="preview" aria-label="Illustrative Asset OS product experience">
+          <div class="preview-head"><strong>Asset OS / Overview</strong><small>Illustrative preview<br>Sample data</small></div>
+          <h3>Needs Attention</h3><p class="caption">The important things, brought together.</p>
+          <div class="task"><span class="task-icon amber">01</span><div><strong>Boiler service due</strong><small>Home · Heating</small></div><span class="due">This week</span></div>
+          <div class="task"><span class="task-icon amber">02</span><div><strong>Freezer temperature check</strong><small>Business · Daily record</small></div><span class="due">Today</span></div>
+          <div class="task"><span class="task-icon">03</span><div><strong>Warranty document added</strong><small>Asset Inbox · Ready to review</small></div><span class="due">New</span></div>
+          <p class="preview-label">Your Week</p>
+          <div class="task"><span class="task-icon">04</span><div><strong>Upcoming renewals &amp; tasks</strong><small>One view of what is coming next</small></div></div>
+          <div class="ask"><strong>Ask Asset OS</strong><p>“Which assets need maintenance this month?”</p></div>
+        </div>
       </div>
-      <div class="icon-card">
-        <i class="fas fa-bell"></i>
-        <h4>Proactive Alerts</h4>
-        <p style="max-width: 700px; margin: 0 auto 2rem; font-size: 1.1rem; line-height: 1.7; color: #333;">Real-time insights on student engagement, attendance drops, and performance risks.</p>
+    </section>
+    <div class="strip"><div class="wrap"><span>Connected asset records</span><span>Intelligent reminders</span><span>Everyday workflows</span><span>Privacy by design</span></div></div>
+    <section id="platform" class="section">
+      <div class="wrap">
+        <p class="eyebrow">The platform</p><h2>From scattered information<br>to a connected system.</h2>
+        <p class="lead">Asset OS is designed to replace fragmented spreadsheets, paper records, email attachments and disconnected reminders with a single operational view.</p>
+        <div class="grid">
+          <article class="card"><span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><path d="M10 6.5h7.5V14M6.5 10v7.5H14"/></svg></span><h3>Asset Graph</h3><p>Connect properties, rooms, equipment, appliances, vehicles, documents and service history. Give each asset a digital record with its own context.</p></article>
+          <article class="card"><span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM4 13h5l1 3h4l1-3h5"/></svg></span><h3>Asset Inbox</h3><p>Bring invoices, receipts, manuals, warranties, certificates and photos into one place. AI-assisted extraction helps turn unstructured information into usable records.</p></article>
+          <article class="card"><span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.8 19h18.4L12 3zM12 9v4M12 16h.01"/></svg></span><h3>Needs Attention</h3><p>Surface upcoming renewals, overdue maintenance, missing records and issues that need a decision, rather than expecting you to search through every asset.</p></article>
+          <article class="card"><span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18M8 15h2m4 0h2"/></svg></span><h3>Your Week</h3><p>See upcoming tasks, inspections, service appointments and deadlines in one weekly view so you can plan ahead.</p></article>
+          <article class="card"><span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H9l-5 4V4zM8 9h8M8 12h5"/></svg></span><h3>Ask Asset OS</h3><p>Ask questions in everyday language about your own assets, documents and records. Find information without having to know where it was stored.</p></article>
+          <article class="card"><span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="m8 9 2 2 5-5M8 15h8M8 18h5"/></svg></span><h3>Workflows &amp; Records</h3><p>Define recurring checks, digital forms, tasks and approvals. Keep a traceable history of completed work and follow up on missing records.</p></article>
+        </div>
       </div>
-      <div class="icon-card">
-        <i class="fas fa-comments"></i>
-        <h4>Natural Language Messaging</h4>
-        <p style="max-width: 700px; margin: 0 auto 2rem; font-size: 1.1rem; line-height: 1.7; color: #333;">Automated, context-aware messages that improve parent-teacher communication.</p>
+    </section>
+    <section id="solutions" class="section soft">
+      <div class="wrap">
+        <p class="eyebrow">Built for everyday life and work</p><h2>One platform. Different needs.</h2><p class="lead">Whether you manage a home, a small business or multiple locations, Asset OS is designed around the things you are responsible for.</p>
+        <div class="audiences">
+          <article class="audience"><span class="tag">For households &amp; property owners</span><h3>Your home, organised.</h3><p>Stay on top of the information, expenses and responsibilities that come with looking after a home.</p><ul><li>Appliances, equipment, vehicles and property records</li><li>Receipts, manuals, warranties and insurance documents</li><li>Boiler servicing, repairs and maintenance history</li><li>Mortgage, utility and household bill records</li><li>NCT, motor tax and renewal reminders</li><li>Relevant energy-efficiency and grant information</li></ul></article>
+          <article class="audience business"><span class="tag">For small businesses &amp; multi-site teams</span><h3>Your operations, connected.</h3><p>Help teams manage equipment, maintenance and routine operational checks without relying on paper or fragmented systems.</p><ul><li>Equipment registers, serial numbers and service history</li><li>Maintenance tasks and planned servicing</li><li>Cleaning, hygiene and temperature records</li><li>Configurable compliance checks and reminders</li><li>Staff task assignments and manager approvals</li><li>Site-level records and audit preparation</li></ul></article>
+        </div>
+        <p class="roadmap">Designed with Irish homes, landlords, cafés, restaurants, retail, childcare and other service businesses in mind. Industry-specific workflows can be configured to suit the organisation's requirements.</p>
       </div>
-      <div class="icon-card">
-        <i class="fas fa-chart-pie"></i>
-        <h4>Analytics That Guide Action</h4>
-        <p style="max-width: 700px; margin: 0 auto 2rem; font-size: 1.1rem; line-height: 1.7; color: #333;">Dashboards and reports that suggest clear steps, not just data points.</p>
+    </section>
+    <section id="how-it-works" class="section">
+      <div class="wrap"><p class="eyebrow">How it is designed to work</p><h2>Start with what you already have.</h2><p class="lead">A simpler way to build useful records, one asset and one document at a time.</p>
+        <div class="steps">
+          <article class="step"><b>01 / ADD</b><h3>Capture information</h3><p>Add an asset, upload a document or take a photo. Avoid unnecessary manual entry.</p></article>
+          <article class="step"><b>02 / ORGANISE</b><h3>Connect the details</h3><p>AI-assisted extraction suggests relevant information, categories and links to your assets for review.</p></article>
+          <article class="step"><b>03 / UNDERSTAND</b><h3>See what matters</h3><p>Identify key dates, missing details, upcoming obligations and recommended next steps.</p></article>
+          <article class="step"><b>04 / ACT</b><h3>Stay in control</h3><p>Review suggestions, set reminders, assign work and approve actions where required.</p></article>
+        </div>
       </div>
-    </div>
-  </section>
-
-  <section class="section" id="gdpr">
-    <h2><i class="fas fa-shield-alt"></i> Compliant and Trusted</h2>
-    <p style="max-width: 700px; margin: 0 auto 2rem; font-size: 1.1rem; line-height: 1.7; color: #333;">NeuroCampus is developed in strict alignment with Irish data privacy and education governance laws. Beyond full GDPR compliance, the platform supports the Irish Department of Education's vision for digital literacy and learning analytics across all school levels.</p>
-    <div class="feature-icons">
-      <div class="icon-card">
-        <i class="fas fa-lock"></i>
-        <h4>GDPR Aligned</h4>
-        <p style="max-width: 700px; margin: 0 auto 2rem; font-size: 1.1rem; line-height: 1.7; color: #333;">Compliant with EU GDPR and Irish Data Protection Commission guidance. Data is encrypted, auditable, and stored securely within the EU.</p>
+    </section>
+    <section id="ai" class="section dark">
+      <div class="wrap"><p class="eyebrow">Intelligence built into the platform</p><h2>More than a place to store data.</h2><p class="lead">The aim is an AI-powered assistant that understands the relationships between your assets, records and responsibilities and helps you take the next appropriate step.</p>
+        <div class="grid">
+          <article class="card"><span class="tag">Understand</span><h3>Documents into intelligence</h3><p>Extract useful fields from documents and photos, such as model numbers, purchase dates and warranty terms, subject to user review.</p></article>
+          <article class="card"><span class="tag">Prioritise</span><h3>Proactive recommendations</h3><p>Use asset context, configured rules and relevant dates to highlight issues, reminders and potential next steps.</p></article>
+          <article class="card"><span class="tag">Assist</span><h3>Conversational AI &amp; voice</h3><p>The product direction includes natural-language and voice-assisted interactions to make recording information and finding answers easier.</p></article>
+          <article class="card"><span class="tag">Automate</span><h3>Permissioned actions</h3><p>Move from advice to action with controlled workflows, task creation and user approvals rather than unrestricted autonomous changes.</p></article>
+          <article class="card"><span class="tag">Connect</span><h3>Services &amp; communications</h3><p>Planned integrations include service-provider coordination, maintenance requests and communication channels such as SMS and WhatsApp, where appropriate and authorised.</p></article>
+          <article class="card"><span class="tag">Adapt</span><h3>Context-aware experience</h3><p>Present relevant information according to the user's role, property, business type and operational needs.</p></article>
+        </div>
+        <p class="roadmap">Asset OS is in development. The capabilities described on this page include the product direction and planned functionality; feature availability may vary as the platform evolves.</p>
       </div>
-      <div class="icon-card">
-        <i class="fas fa-book-open"></i>
-        <h4>Curriculum & Compliance Ready</h4>
-        <p style="max-width: 700px; margin: 0 auto 2rem; font-size: 1.1rem; line-height: 1.7; color: #333;">Built to support Ireland's Junior and Leaving Cert structure, with full compatibility for DEIS and NCCA policies.</p>
+    </section>
+    <section id="compliance" class="section">
+      <div class="wrap split">
+        <div><p class="eyebrow">Operational confidence</p><h2>Make routine checks part of everyday work.</h2><p class="lead">The compliance and recording engine is designed to help businesses configure what needs recording, how often and by whom. For example, a café could set opening and closing freezer temperature checks, flag missing entries and route exceptions to a manager.</p><p class="lead">Asset OS aims to support consistent record-keeping and audit readiness. It does not certify regulatory compliance or replace professional advice.</p></div>
+        <div class="privacy"><h3>Trust and control by design</h3><ul><li>Role-based access for owners, managers and staff</li><li>Configurable approval and permission boundaries</li><li>Traceable records and change history</li><li>Privacy-conscious AI processing and data handling</li><li>European data protection and hosting considerations</li></ul><p class="roadmap">Security and privacy are design priorities, not claims of independent certification.</p></div>
       </div>
-      <div class="icon-card">
-        <i class="fas fa-chart-bar"></i>
-        <h4>Digital Strategy Fit</h4>
-        <p style="max-width: 700px; margin: 0 auto 2rem; font-size: 1.1rem; line-height: 1.7; color: #333;">Enables schools to meet the Department of Education’s Digital Strategy 2027 goals through ethical, transparent learning analytics.</p>
+    </section>
+    <section id="about" class="section soft">
+      <div class="wrap split">
+        <div><p class="eyebrow">The company behind Asset OS</p><h2>Built in Ireland.<br>Designed for real life.</h2><p class="lead"><strong>ITELEMATIK LIMITED</strong> is an Irish software and AI technology company, incorporated in Ireland on 26 April 2021. We develop Asset OS to make managing physical assets, property and everyday operations simpler and more intelligent.</p><p class="lead">Asset OS is a product of ITELEMATIK LIMITED. This website, <a href="https://itelematik.com/">itelematik.com</a>, is the official corporate website of ITELEMATIK LIMITED.</p></div>
+        <div class="company" id="company-information"><h3 style="margin-bottom:14px">Company information</h3><dl>
+          <div><dt>Legal company name</dt><dd>ITELEMATIK LIMITED</dd></div>
+          <div><dt>Company type</dt><dd>Private Company Limited by Shares</dd></div>
+          <div><dt>Registration authority</dt><dd>Companies Registration Office (CRO), Ireland</dd></div>
+          <div><dt>Company registration number</dt><dd>693710</dd></div>
+          <div><dt>Incorporation date</dt><dd>26 April 2021</dd></div>
+          <div><dt>Registered legal address</dt><dd><address>2 Shackleton Manor, Lucan, Dublin, K78 K4A7, Ireland</address></dd></div>
+          <div><dt>Legal Entity Identifier (LEI)</dt><dd><a href="https://lei.bloomberg.com/leis/view/984500E9VEAC66475585">984500E9VEAC66475585</a></dd></div>
+          <div><dt>Official website</dt><dd><a href="https://itelematik.com/">https://itelematik.com/</a></dd></div>
+        </dl></div>
       </div>
-    </div>
-  </section>
-
-  <section class="section" id="benefits">
-    <h2><i class="fas fa-rocket"></i> How NeuroCampus Elevates Education</h2>
-    <p style="max-width: 700px; margin: 0 auto 2rem; font-size: 1.1rem; line-height: 1.7; color: #333;">Explore the powerful AI-driven benefits transforming how Irish schools operate.</p>
-    <div class="feature-icons">
-      <div class="icon-card">
-        <i class="fas fa-calendar-check"></i>
-        <h4>AI Scheduling</h4>
-        <p style="max-width: 700px; margin: 0 auto 2rem; font-size: 1.1rem; line-height: 1.7; color: #333;">Smart allocation of subjects, rooms, and teachers with zero clashes.</p>
+    </section>
+    <section id="contact" class="section">
+      <div class="wrap split"><div><p class="eyebrow">Get in touch</p><h2>Let’s make managing things simpler.</h2><p class="lead">Interested in Asset OS for your home or business? Contact ITELEMATIK LIMITED for product updates, early access enquiries, demonstrations or partnership opportunities.</p><p class="roadmap">Asset OS is being developed with an Ireland-first focus.</p></div>
+        <form class="contact-form" action="https://formspree.io/f/xvgaeywn" method="POST">
+          <label>Your name<input name="name" type="text" autocomplete="name" required></label>
+          <label>Your email<input name="email" type="email" autocomplete="email" required></label>
+          <label>I'm interested in<select name="interest"><option>Asset OS for my home</option><option>Asset OS for my business</option><option>Early access or a demonstration</option><option>Partnership or general business enquiry</option></select></label>
+          <label>Your message<textarea name="message" rows="5" required></textarea></label>
+          <p class="form-note">Please do not include sensitive personal information in this enquiry. Your submission is sent via Formspree to ITELEMATIK LIMITED for the purpose of responding to your request.</p>
+          <button type="submit" class="button">Send enquiry</button>
+        </form>
       </div>
-      <div class="icon-card">
-        <i class="fas fa-chart-line"></i>
-        <h4>Performance Insights</h4>
-        <p style="max-width: 700px; margin: 0 auto 2rem; font-size: 1.1rem; line-height: 1.7; color: #333;">Predict student outcomes and intervene early with actionable analytics.</p>
-      </div>
-      <div class="icon-card">
-        <i class="fas fa-user-shield"></i>
-        <h4>Secure Access</h4>
-        <p style="max-width: 700px; margin: 0 auto 2rem; font-size: 1.1rem; line-height: 1.7; color: #333;">Role-based secure access for parents, teachers, and admins.</p>
-      </div>
-      <div class="icon-card">
-        <i class="fas fa-envelope-open-text"></i>
-        <h4>Smart Messaging</h4>
-        <p style="max-width: 700px; margin: 0 auto 2rem; font-size: 1.1rem; line-height: 1.7; color: #333;">Intelligent communication tools to reach the right audience.</p>
-      </div>
-      <div class="icon-card">
-        <i class="fas fa-clock"></i>
-        <h4>Time-Saving Automation</h4>
-        <p style="max-width: 700px; margin: 0 auto 2rem; font-size: 1.1rem; line-height: 1.7; color: #333;">Reduces administrative overhead so staff can focus on student outcomes, not paperwork.</p>
-      </div>
-      <div class="icon-card">
-        <i class="fas fa-eye"></i>
-        <h4>Holistic Visibility</h4>
-        <p style="max-width: 700px; margin: 0 auto 2rem; font-size: 1.1rem; line-height: 1.7; color: #333;">Unified dashboards for attendance, academics, and well-being — accessible by role.</p>
-      </div>
-      <div class="icon-card">
-        <i class="fas fa-school"></i>
-        <h4>Tailored for Ireland</h4>
-        <p style="max-width: 700px; margin: 0 auto 2rem; font-size: 1.1rem; line-height: 1.7; color: #333;">Built around Irish curriculum, school culture, and compliance needs.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="comparison">
-  <h2><i class="fas fa-balance-scale"></i> Feature Comparison</h2>
-  <p style="max-width: 700px; margin: 0 auto 2rem; font-size: 1.1rem; line-height: 1.7; color: #333;">How NeuroCampus stacks up against traditional school platforms.</p>
-  <div style="overflow-x:auto; max-width: 900px; margin: 0 auto;">
-    <table style="width:100%; border-collapse: collapse; font-size: 1rem;">
-      <thead style="background-color: #0077ff; color: white;">
-        <tr>
-          <th style="padding: 1rem; text-align: left;">Feature</th>
-          <th style="padding: 1rem;">NeuroCampus</th>
-          <th style="padding: 1rem;">Traditional Platforms</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td style="padding: 1rem;">AI Scheduling</td>
-          <td style="text-align: center; color: green;"><i class='fas fa-check-circle'></i></td>
-          <td style="text-align: center; color: red;"><i class='fas fa-times-circle'></i></td>
-        </tr>
-        <tr style="background-color: #f9f9f9;">
-          <td style="padding: 1rem;">Performance Prediction</td>
-          <td style="text-align: center;">✅</td>
-          <td style="text-align: center; color: orange;"><i class='fas fa-exclamation-triangle'></i> Manual</td>
-        </tr>
-        <tr>
-          <td style="padding: 1rem;">Smart Messaging</td>
-          <td style="text-align: center;">✅</td>
-          <td style="text-align: center; color: orange;"><i class='fas fa-exclamation-circle'></i> Email Only</td>
-        </tr>
-        <tr style="background-color: #f9f9f9;">
-          <td style="padding: 1rem;">GDPR & DEIS Ready</td>
-          <td style="text-align: center;">✅</td>
-          <td style="text-align: center; color: orange;"><i class='fas fa-info-circle'></i> Generic</td>
-        </tr>
-        <tr>
-          <td style="padding: 1rem;">Real-time Dashboards</td>
-          <td style="text-align: center;">✅</td>
-          <td style="text-align: center; color: orange;"><i class='fas fa-chart-bar'></i> Static Reports</td>
-        </tr>
-        <tr style="background-color: #f9f9f9;">
-          <td style="padding: 1rem;">Parent Engagement</td>
-          <td style="text-align: center;">✅</td>
-          <td style="text-align: center; color: orange;"><i class='fas fa-phone'></i> Manual Calls</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-  <section class="section" id="about">
-    <h2><i class="fas fa-users"></i> About iTelematik</h2>
-    <p style="max-width: 700px; margin: 0 auto 2rem; font-size: 1.1rem; line-height: 1.7; color: #333;">iTelematik is a proudly Irish software company focused on reshaping the future of education with ethical AI. Rooted in local values and built with global standards, our solutions are designed to empower schools with clarity, intelligence, and efficiency.</p>
-    <div class="feature-icons">
-      <div class="icon-card">
-        <i class="fas fa-flag"></i>
-        <h4>Irish Roots</h4>
-        <p style="max-width: 700px; margin: 0 auto 2rem; font-size: 1.1rem; line-height: 1.7; color: #333;">Founded and developed in Ireland, understanding the unique needs of Irish schools and communities.</p>
-      </div>
-      <div class="icon-card">
-        <i class="fas fa-lightbulb"></i>
-        <h4>Innovation First</h4>
-        <p style="max-width: 700px; margin: 0 auto 2rem; font-size: 1.1rem; line-height: 1.7; color: #333;">Combining AI and real-world education expertise to deliver smarter, more responsive systems.</p>
-      </div>
-      <div class="icon-card">
-        <i class="fas fa-globe-europe"></i>
-        <h4>Global Standards</h4>
-        <p style="max-width: 700px; margin: 0 auto 2rem; font-size: 1.1rem; line-height: 1.7; color: #333;">Fully GDPR-compliant and scalable, ready for broader European education transformation.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="contact">
-  <h2><i class="fas fa-envelope"></i> Contact Us</h2>
-  <p style="max-width: 700px; margin: 0 auto 2rem; font-size: 1.1rem; line-height: 1.7; color: #333;">Have questions or want a personalised demo of NeuroCampus? Fill out the form and we’ll get back to you promptly.</p>
-  <form action="https://formspree.io/f/xvgaeywn" method="POST" style="max-width: 600px; margin: 2rem auto; display: flex; flex-direction: column; gap: 1rem;">
-    <input type="text" name="name" placeholder="Your Name" required style="padding: 1rem; font-size: 1rem; border: 1px solid #ccc; border-radius: 6px;" />
-    <input type="email" name="email" placeholder="Your Email" required style="padding: 1rem; font-size: 1rem; border: 1px solid #ccc; border-radius: 6px;" />
-    <textarea name="message" rows="5" placeholder="Your Message" required style="padding: 1rem; font-size: 1rem; border: 1px solid #ccc; border-radius: 6px;"></textarea>
-    <input type="submit" value="Send Message" style="background-color: #0077ff; color: white; padding: 1rem; font-size: 1rem; border: none; border-radius: 6px; cursor: pointer;" />
-  </form>
-</section>
-
-  <footer>
-    &copy; 2025 iTelematik Ltd. All rights reserved.
-  </footer>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap"><div class="footer-grid"><div><strong style="font-size:1.5rem">Asset OS.</strong><p>An AI-first platform for assets and everyday operations.</p><p>Developed by ITELEMATIK LIMITED.</p></div><div><strong>ITELEMATIK LIMITED</strong><p>Registered in Ireland · CRO No. 693710</p><address>Registered legal address: 2 Shackleton Manor, Lucan, Dublin, K78 K4A7, Ireland</address><p>Official website: <a href="https://itelematik.com/">itelematik.com</a></p></div></div><div class="footer-bottom"><p>&copy; 2026 ITELEMATIK LIMITED. All rights reserved.</p><p><a href="#company-information">Company information</a> &nbsp;·&nbsp; <a href="#contact">Contact</a></p></div></div></footer>
 </body>
 </html>
